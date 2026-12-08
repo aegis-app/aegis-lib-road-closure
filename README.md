@@ -28,7 +28,7 @@ NEXCO の交通情報サイトのスクレイピングも行わない
 
 Python 版: 兄弟リポジトリ `aegis-lib-road-closure-py`
 (同じフィクスチャを契約として、出力の一致を契約テストで
-固定している。二言語方針は `../SPLIT-PLAN.md` 参照)
+固定している。二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)
 
 設計とイベントモデル: `DESIGN.md`
 
